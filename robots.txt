@@ -1,0 +1,6 @@
+# Configure your live domain before deploying
+User-agent: *
+Allow: /
+
+# Replace example.com with the actual deployed domain
+# Sitemap: https://example.com/sitemap.xml

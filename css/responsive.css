@@ -1,0 +1,312 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   Tested across 1920, 1440, 1280, 1024, 768, 414, 390, 375, and 360px
+   ========================================================================== */
+
+/* ---- Compact Desktop (<= 1199px) ---- */
+@media (max-width: 1199px) {
+  :root {
+    --section-padding-y: 80px;
+  }
+
+  .nav-pill-link {
+    padding: 7px 10px;
+    font-size: 0.84rem;
+  }
+
+  .philosophy-grid,
+  .methodology-grid,
+  .resources-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-top {
+    grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+    gap: 28px;
+  }
+}
+
+/* ---- Tablet (<= 1024px) ---- */
+@media (max-width: 1024px) {
+  .nav-pill-wrapper,
+  .header-cta-btn {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .hero-word {
+    font-size: clamp(3.8rem, 10vw, 6.2rem);
+  }
+
+  .hero-word--left {
+    margin-right: -18px;
+  }
+
+  .hero-word--right {
+    margin-left: -18px;
+  }
+
+  .hero-portrait-frame {
+    width: 265px;
+    height: 355px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .books-grid,
+  .subjects-grid,
+  .achievements-grid,
+  .courses-grid,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---- Mobile (<= 767px) ---- */
+@media (max-width: 767px) {
+  :root {
+    --section-padding-y: 60px;
+    --container-padding-x: 20px;
+    --text-section: 1.85rem;
+  }
+
+  .inset-band {
+    margin: 20px 10px;
+    border-radius: 24px;
+  }
+
+  .surface-section--rounded-bottom {
+    border-radius: 0 0 24px 24px;
+  }
+
+  .hero-section {
+    padding: 98px 0 52px;
+    min-height: auto;
+  }
+
+  .hero-stage {
+    flex-direction: column;
+    min-height: auto;
+    gap: 0;
+    padding: 8px 0 12px;
+  }
+
+  .hero-word {
+    font-size: 4.5rem;
+    align-self: center;
+  }
+
+  .hero-word--left {
+    margin: 0 0 -14px;
+  }
+
+  .hero-word--right {
+    margin: -14px 0 0;
+  }
+
+  .hero-portrait-frame {
+    width: 224px;
+    height: 296px;
+    border-radius: 28px;
+  }
+
+  .floating-badge {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+  }
+
+  .floating-badge--top-left {
+    left: -18px;
+    top: 14px;
+  }
+
+  .floating-badge--right {
+    right: -18px;
+    top: 70px;
+  }
+
+  .hero-footer {
+    margin-inline: auto;
+    text-align: center;
+    align-items: center;
+  }
+
+  .hero-tagline {
+    font-size: 1.25rem;
+  }
+
+  .hero-cta-group {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+
+  .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experience-list::before {
+    left: 16px;
+  }
+
+  .experience-item {
+    padding-left: 44px;
+  }
+
+  .experience-node {
+    left: 5px;
+    width: 22px;
+    height: 22px;
+  }
+
+  .philosophy-grid,
+  .books-grid,
+  .skills-panels-grid,
+  .subjects-grid,
+  .achievements-grid,
+  .methodology-grid,
+  .courses-grid,
+  .resources-grid,
+  .testimonials-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .books-grid .book-item {
+    max-width: 340px;
+    width: 100%;
+    margin-inline: auto;
+  }
+
+  .skill-chips-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-portrait-row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-cta-row,
+  .contact-social-row {
+    justify-content: center;
+  }
+
+  .contact-form-card {
+    padding: 24px 20px;
+  }
+
+  .free-notes-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 28px 22px 26px 26px;
+    gap: 18px;
+  }
+
+  .free-notes-icon-wrap {
+    display: flex;
+    justify-content: center;
+  }
+
+  .free-notes-body {
+    align-items: center;
+  }
+
+  .free-notes-actions,
+  .free-notes-btn {
+    width: 100%;
+  }
+
+  .free-notes-btn {
+    white-space: normal;
+    line-height: 1.3;
+    padding: 14px 20px;
+  }
+
+  .free-notes-meta {
+    text-align: left;
+  }
+
+  .faq-trigger {
+    padding: 18px 18px;
+    font-size: 0.98rem;
+  }
+
+  .faq-answer {
+    padding: 0 18px 18px;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 28px;
+  }
+
+  .footer-brand,
+  .footer-socials {
+    justify-content: center;
+  }
+
+  .footer-tagline {
+    margin-inline: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-legal {
+    justify-content: center;
+  }
+}
+
+/* ---- Small Mobile (<= 414px) ---- */
+@media (max-width: 414px) {
+  :root {
+    --container-padding-x: 16px;
+  }
+
+  .inset-band {
+    margin: 16px 6px;
+    border-radius: 18px;
+  }
+
+  .brand-text {
+    font-size: 1.25rem;
+  }
+
+  .mobile-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero-word {
+    font-size: 3.7rem;
+  }
+
+  .hero-portrait-frame {
+    width: 196px;
+    height: 260px;
+  }
+}
